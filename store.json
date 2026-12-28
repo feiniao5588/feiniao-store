@@ -316,6 +316,36 @@
         "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/v2rayng.png",
         "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/v2rayng.png"
       ]
+    },
+    {
+      "id": "gboard",
+      "name": "谷歌输入法",
+      "packageName": "com.google.android.inputmethod.latin",
+      "description": "谷歌 Gboard 输入法，支持拼音、语音输入、滑行输入，arm64 单个安装包。",
+      "versionCode": 176125094,
+      "versionName": "18.8.4.1022711984",
+      "sizeBytes": 80171144,
+      "sha256": "0c2da69d8ec8bbbd6ac765f1946048eaa74184ffa1993d4eea62dc1bfcb6af8c",
+      "changelog": "新增谷歌输入法 18.8.4，下载时自动拼回完整安装包。",
+      "iconText": "Gboard",
+      "color": "#4285F4",
+      "category": "工具",
+      "platforms": [
+        "phone"
+      ],
+      "partCount": 4,
+      "partBase": "Gboard-18.8.4.1022711984-arm64.apk.part",
+      "apkUrls": [],
+      "requirements": "安卓 8.0 以上 · arm64 手机 · 约 77MB（建议WiFi）· 安装后需在系统设置里启用并切换为默认输入法",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/gboard.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/gboard.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/gboard.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/gboard.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/gboard.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/gboard.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/gboard.png"
+      ]
     }
   ]
 }
