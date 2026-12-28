@@ -346,6 +346,42 @@
         "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/gboard.png",
         "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/gboard.png"
       ]
+    },
+    {
+      "id": "escape",
+      "name": "密室逃脱",
+      "packageName": "com.feiniao.escape",
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "sizeBytes": 126442,
+      "sha256": "ccf9509d7539ed1992a6ac61581c8f1ef3397bc373c3fec385f0adb5d8f89051",
+      "platforms": [
+        "phone"
+      ],
+      "category": "游戏",
+      "description": "点击探索解谜：书房、实验室、地下室3个房间，找道具、用线索、破机关，逃出密室。带逐级提示和进度保存。",
+      "requirements": "安卓 5.0 以上 · 手机触屏 · 无广告无联网",
+      "changelog": "新增密室逃脱，3个房间解谜关卡。",
+      "iconText": "密室",
+      "color": "#5A4632",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/escape.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/escape.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/escape.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/escape.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/escape.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/escape.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/escape.png"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-escape-v1.0.0.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-escape-v1.0.0.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-escape-v1.0.0.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-escape-v1.0.0.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-escape-v1.0.0.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-escape-v1.0.0.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-escape-v1.0.0.apk"
+      ]
     }
   ]
 }
