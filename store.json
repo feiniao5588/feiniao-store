@@ -1,0 +1,321 @@
+{
+  "version": 2,
+  "comment": "飞鸟应用商店目录，分 TV 版和手机版：stores.tv / stores.phone 为两版商店自更新条目，store 为旧版兼容（指向 TV 版）。往 apps 里加一项并写 platforms（tv/phone，可两个都写），对应版商店自动出现，不用升级商店。versionCode 必须与 APK 一致，不要写高。",
+  "stores": {
+    "tv": {
+      "id": "feiniao-store-tv",
+      "name": "飞鸟应用商店TV",
+      "packageName": "com.feiniao.store",
+      "description": "飞鸟自用应用商店，可安装、更新、打开应用",
+      "versionCode": 13,
+      "versionName": "1.5.3",
+      "sizeBytes": 561287,
+      "sha256": "c54f0f89340839ba38cbca1f1b7c986c705bb326a55ad41128c78855a2960f6e",
+      "changelog": "商店迁到新仓库 feiniao5588/feiniao-store，目录与下载改走新仓库。",
+      "iconText": "商店",
+      "color": "#E85D2A",
+      "platforms": [
+        "tv"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-tv-v1.5.3.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-tv-v1.5.3.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk"
+      ],
+      "category": "系统",
+      "requirements": "安卓 5.0 以上 · 电视遥控器操作",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/store-tv.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/store-tv.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/store-tv.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/store-tv.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/store-tv.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/store-tv.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/store-tv.png"
+      ]
+    },
+    "phone": {
+      "id": "feiniao-store-phone",
+      "name": "飞鸟应用商店",
+      "packageName": "com.feiniao.store.phone",
+      "description": "飞鸟自用应用商店，可安装、更新、打开应用",
+      "versionCode": 13,
+      "versionName": "1.5.3",
+      "sizeBytes": 561283,
+      "sha256": "e95779dc8f4fcdcdafb0953aefc28b6959a5b32c611511f9021a249fc53165f8",
+      "changelog": "商店迁到新仓库 feiniao5588/feiniao-store，目录与下载改走新仓库。",
+      "iconText": "商店",
+      "color": "#0E9F8A",
+      "platforms": [
+        "phone"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-phone-v1.5.3.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-phone-v1.5.3.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.5.3.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.5.3.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.5.3.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.5.3.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.5.3.apk"
+      ],
+      "category": "系统",
+      "requirements": "安卓 5.0 以上 · 手机触屏操作",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/store-phone.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/store-phone.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/store-phone.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/store-phone.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/store-phone.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/store-phone.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/store-phone.png"
+      ]
+    }
+  },
+  "store": {
+    "id": "feiniao-store-tv",
+    "name": "飞鸟应用商店TV",
+    "packageName": "com.feiniao.store",
+    "description": "飞鸟自用应用商店，可安装、更新、打开应用",
+    "versionCode": 13,
+    "versionName": "1.5.3",
+    "sizeBytes": 561287,
+    "sha256": "c54f0f89340839ba38cbca1f1b7c986c705bb326a55ad41128c78855a2960f6e",
+    "changelog": "商店迁到新仓库 feiniao5588/feiniao-store，目录与下载改走新仓库。",
+    "iconText": "商店",
+    "color": "#E85D2A",
+    "platforms": [
+      "tv"
+    ],
+    "apkUrls": [
+      "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-tv-v1.5.3.apk",
+      "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-tv-v1.5.3.apk",
+      "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk",
+      "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk",
+      "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk",
+      "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk",
+      "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk"
+    ],
+    "category": "系统",
+    "requirements": "安卓 5.0 以上 · 电视遥控器操作",
+    "iconUrls": [
+      "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/store-tv.png",
+      "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/store-tv.png",
+      "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/store-tv.png",
+      "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/store-tv.png",
+      "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/store-tv.png",
+      "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/store-tv.png",
+      "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/store-tv.png"
+    ]
+  },
+  "apps": [
+    {
+      "id": "feiniao-tv",
+      "name": "中国电视直播",
+      "packageName": "com.feiniao.tv",
+      "description": "央视+卫视直播，遥控器操作；后台检测播放源，只显示能播放的频道，播放源可查询增加。",
+      "versionCode": 10,
+      "versionName": "1.0.9",
+      "sizeBytes": 3927556,
+      "sha256": "f9c15fbebfc2f03d49f230b1c06ca1dbd2c41f93753be83749a7619cede71843",
+      "changelog": "后台自动检测播放源，只显示能播放的频道；音量增强；源列表可查询扩展。",
+      "iconText": "电视",
+      "color": "#1F6FEB",
+      "platforms": [
+        "tv"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-tv-v1.0.9.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-tv-v1.0.9.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-tv-v1.0.9.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-tv-v1.0.9.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-tv-v1.0.9.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-tv-v1.0.9.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-tv-v1.0.9.apk"
+      ],
+      "category": "影音",
+      "requirements": "安卓电视 · 遥控器操作 · 需联网看直播",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/feiniao-tv.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/feiniao-tv.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/feiniao-tv.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/feiniao-tv.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/feiniao-tv.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/feiniao-tv.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/feiniao-tv.png"
+      ]
+    },
+    {
+      "id": "feiniao-lock",
+      "name": "一键锁屏",
+      "packageName": "com.feiniao.lock",
+      "description": "点桌面图标立即锁屏，兼容安卓4.0以上；两种激活方式，激活后点图标直接锁屏",
+      "versionCode": 2,
+      "versionName": "1.1.0",
+      "sizeBytes": 37928,
+      "sha256": "a1f39fcf2cfab18a1327752811c6b3bea036cd64e95f80622896757a2ec2114f",
+      "changelog": "修复用不了：新增说明页和无障碍备用激活，兼容安卓4.0以上。",
+      "iconText": "锁屏",
+      "color": "#FF7A1A",
+      "platforms": [
+        "phone"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-lock-v1.1.0.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-lock-v1.1.0.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-lock-v1.1.0.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-lock-v1.1.0.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-lock-v1.1.0.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-lock-v1.1.0.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-lock-v1.1.0.apk"
+      ],
+      "category": "工具",
+      "requirements": "安卓 4.0 以上 · 首次需激活设备管理器或无障碍",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/feiniao-lock.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/feiniao-lock.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/feiniao-lock.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/feiniao-lock.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/feiniao-lock.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/feiniao-lock.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/feiniao-lock.png"
+      ]
+    },
+    {
+      "id": "chrome",
+      "name": "Chrome 浏览器",
+      "packageName": "com.android.chrome",
+      "description": "谷歌 Chrome 浏览器，arm64 单个安装包，安卓10以上",
+      "versionCode": 819506004,
+      "versionName": "160.0.8195.60",
+      "sizeBytes": 293564712,
+      "sha256": "684a9ca5bd758cb0bbd32c605f7ec94b23358e9e47b343d2f6dda77af4f05995",
+      "changelog": "Chrome 160.0.8195.60 arm64，下载时自动拼回完整安装包。",
+      "iconText": "Chrome",
+      "color": "#4285F4",
+      "category": "工具",
+      "platforms": [
+        "phone"
+      ],
+      "partCount": 14,
+      "partBase": "Chrome-160.0.8195.60-arm64.apk.part",
+      "apkUrls": [],
+      "requirements": "安卓 10 以上 · arm64 手机 · 约 280MB 空间（下载约280MB，建议WiFi）",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/chrome.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/chrome.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/chrome.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/chrome.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/chrome.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/chrome.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/chrome.png"
+      ]
+    },
+    {
+      "id": "feiniao-tetris",
+      "name": "俄罗斯方块",
+      "packageName": "com.feiniao.tetris",
+      "description": "经典街机风俄罗斯方块：10x20棋盘、幽灵落点、下一个预览，触屏按钮加滑动手势，消行升级加速，最高分本地保存。无广告、无需联网。",
+      "versionCode": 2,
+      "versionName": "1.0.1",
+      "sizeBytes": 42247,
+      "sha256": "7645994205991de13dcd66fd77362929e2c5462554b488bed684f24e1db4c542",
+      "changelog": "旋转按钮移到最右边，新增速度档位选择（慢速/标准/快速/极速）。",
+      "iconText": "方块",
+      "color": "#D500F9",
+      "platforms": [
+        "phone"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-tetris-v1.0.1.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-tetris-v1.0.1.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-tetris-v1.0.1.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-tetris-v1.0.1.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-tetris-v1.0.1.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-tetris-v1.0.1.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-tetris-v1.0.1.apk"
+      ],
+      "category": "游戏",
+      "requirements": "安卓 5.0 以上 · 手机触屏操作 · 无需联网",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/feiniao-tetris.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/feiniao-tetris.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/feiniao-tetris.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/feiniao-tetris.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/feiniao-tetris.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/feiniao-tetris.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/feiniao-tetris.png"
+      ]
+    },
+    {
+      "id": "usque",
+      "name": "Usque",
+      "packageName": "io.github.georgexie2333.usque",
+      "description": "Cloudflare WARP 客户端，可选链式出口与分流。来源 GitHub GeorgeXie2333/usque-app 官方发布版，未改动官方签名。",
+      "versionCode": 34002,
+      "versionName": "0.4.1",
+      "sizeBytes": 20920788,
+      "sha256": "0fc8ce30189658f0d28b472530f69fe9d646d510a11ef456f1bec4131c315d7c",
+      "changelog": "首次上架：官方 v0.4.1 arm64 版，下载直连上游仓库。",
+      "iconText": "WARP",
+      "color": "#F48120",
+      "platforms": [
+        "phone",
+        "tv"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/GeorgeXie2333/usque-app/releases/download/v0.4.1/usque-v0.4.1-android-arm64-v8a.apk",
+        "https://gh-proxy.com/https://github.com/GeorgeXie2333/usque-app/releases/download/v0.4.1/usque-v0.4.1-android-arm64-v8a.apk",
+        "https://ghfast.top/https://github.com/GeorgeXie2333/usque-app/releases/download/v0.4.1/usque-v0.4.1-android-arm64-v8a.apk",
+        "https://github.com/GeorgeXie2333/usque-app/releases/download/v0.4.1/usque-v0.4.1-android-arm64-v8a.apk"
+      ],
+      "category": "工具",
+      "requirements": "安卓 8.0 以上 · arm64 · 手机/电视均可装 · 首次使用需允许VPN连接",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/usque.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/usque.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/usque.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/usque.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/usque.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/usque.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/usque.png"
+      ]
+    },
+    {
+      "id": "v2rayng",
+      "name": "v2rayNG",
+      "packageName": "com.v2ray.ang",
+      "description": "V2Ray/Xray 安卓客户端，支持 VMess/VLESS/Trojan/Shadowsocks 等协议。来源 GitHub 2dust/v2rayNG。",
+      "versionCode": 4000755,
+      "versionName": "2.3.15",
+      "sizeBytes": 32462468,
+      "sha256": "ec53590f042ebb3998169506164ca72eeb84de938d6ed8e888d3b10031f548e3",
+      "changelog": "首次上架：官方 2.3.15 arm64 版，下载直连上游仓库。",
+      "iconText": "V2",
+      "color": "#1565C0",
+      "platforms": [
+        "phone"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_arm64-v8a.apk",
+        "https://gh-proxy.com/https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_arm64-v8a.apk",
+        "https://ghfast.top/https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_arm64-v8a.apk",
+        "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_arm64-v8a.apk"
+      ],
+      "category": "工具",
+      "requirements": "安卓 7.0 以上 · arm64 · 手机触屏操作 · 首次使用需允许VPN连接",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/v2rayng.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/v2rayng.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/v2rayng.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/v2rayng.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/v2rayng.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/v2rayng.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/v2rayng.png"
+      ]
+    }
+  ]
+}
