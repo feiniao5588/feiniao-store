@@ -346,6 +346,39 @@
         "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/gboard.png",
         "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/gboard.png"
       ]
+    },
+    {
+      "id": "komi-store",
+      "name": "Komi Store",
+      "packageName": "zed.rainxch.githubstore",
+      "description": "GitHub 应用商店客户端，可浏览、发现并一键安装 GitHub（及 Codeberg/Forgejo）上的开源应用，原名 GitHub Store。来源 GitHub komi-store/komi-store 官方发布版，未改动官方签名。",
+      "versionCode": 23,
+      "versionName": "1.9.4",
+      "sizeBytes": 44754752,
+      "sha256": "98d859045d149f0d589942a32dcd465c6b1b9cc71347f050ef5c6e6decef3ac0",
+      "platforms": [
+        "phone"
+      ],
+      "category": "工具",
+      "iconText": "Komi",
+      "color": "#37474F",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/komi-store.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/komi-store.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/komi-store.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/komi-store.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/komi-store.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/komi-store.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/komi-store.png"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4.apk",
+        "https://gh-proxy.com/https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4.apk",
+        "https://ghfast.top/https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4.apk",
+        "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4.apk"
+      ],
+      "requirements": "安卓 8.0 以上 · 通用包含 arm64 · 手机触屏操作（无TV版）· 安装应用时需允许安装未知应用",
+      "changelog": "新增 Komi Store 1.9.4，下载直连上游仓库。"
     }
   ]
 }
