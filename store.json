@@ -412,6 +412,37 @@
       ],
       "requirements": "安卓 8.0 以上 · arm64 · 手机触屏操作（无TV版）· 首次使用需允许悬浮窗和屏幕共享，视频翻译需安卓10以上",
       "changelog": "新增屏译 0.4.8，下载直连上游仓库。"
+    },
+    {
+      "id": "droidpod",
+      "name": "DroidPod",
+      "packageName": "me.hyunseob.droidpod",
+      "description": "把备用安卓手机变成 AI 助手可远程操作的 MCP 服务器：打开应用、读屏幕、点击输入、读通知并回复、自带浏览器上网办事，无需电脑和 root。来源 GitHub HyunSeob/droidpod 官方发布版，未改动官方签名，下载直连上游不转存。",
+      "versionCode": 37,
+      "versionName": "1.2.1",
+      "sizeBytes": 205662685,
+      "sha256": "04e6498f80ae20c8369bed3fa27928af9412acebb6bd28c843da7f8a929cb9a7",
+      "platforms": [
+        "phone"
+      ],
+      "category": "工具",
+      "iconText": "Droid",
+      "color": "#3DDC84",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/HyunSeob/droidpod/raw/v1.2.1/docs/assets/droidpod-icon.png",
+        "https://gh-proxy.com/https://github.com/HyunSeob/droidpod/raw/v1.2.1/docs/assets/droidpod-icon.png",
+        "https://cdn.jsdmirror.cn/gh/HyunSeob/droidpod@v1.2.1/docs/assets/droidpod-icon.png",
+        "https://cdn.jsdelivr.net/gh/HyunSeob/droidpod@v1.2.1/docs/assets/droidpod-icon.png",
+        "https://raw.githubusercontent.com/HyunSeob/droidpod/v1.2.1/docs/assets/droidpod-icon.png"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/HyunSeob/droidpod/releases/download/v1.2.1/droidpod-v1.2.1.apk",
+        "https://gh-proxy.com/https://github.com/HyunSeob/droidpod/releases/download/v1.2.1/droidpod-v1.2.1.apk",
+        "https://ghfast.top/https://github.com/HyunSeob/droidpod/releases/download/v1.2.1/droidpod-v1.2.1.apk",
+        "https://github.com/HyunSeob/droidpod/releases/download/v1.2.1/droidpod-v1.2.1.apk"
+      ],
+      "requirements": "安卓 9.0 以上 · arm64 · 建议装备用手机 · 首次需开无障碍、通知读取、电池不限制并登录 Tailscale · 配对后助手有完整操作权限，银行支付等应用请先设为受保护",
+      "changelog": "新增 DroidPod 1.2.1，下载直连上游官方仓库。"
     }
   ]
 }
