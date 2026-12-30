@@ -506,6 +506,39 @@
         "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/tvbee-sender.png",
         "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/tvbee-sender.png"
       ]
+    },
+    {
+      "id": "nestbox",
+      "name": "NestBox",
+      "packageName": "app.nbox",
+      "description": "开源安卓虚拟机（GPL-3.0）：免 Root、免电脑，在手机里跑完整的第二套安卓，可选安卓 10/13/16/17（LineageOS，部分带 Google Play），带 GPU 加速，可多开虚拟机，虚拟机内可开 Root。来源 GitHub rifatrajbd/NestBox-An-Android-Emulator-Support-Lineage-OS 官方发布版，未改动官方签名，下载直连上游不转存。项目较新、主要在一台红米手机上测试，其他机型可能有 bug，重要资料不要只放在虚拟机里。",
+      "versionCode": 27,
+      "versionName": "0.9.1",
+      "sizeBytes": 66524662,
+      "sha256": "ce2ee35515797cddde75074adbfab4fd0cf006d184375c23219c4ac0cf5e3fc0",
+      "platforms": [
+        "phone"
+      ],
+      "category": "工具",
+      "iconText": "Nest",
+      "color": "#4C8DFF",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/nestbox.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/nestbox.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/nestbox.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/nestbox.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/nestbox.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/nestbox.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/nestbox.png"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/rifatrajbd/NestBox-An-Android-Emulator-Support-Lineage-OS/releases/download/v0.9.1/NestBox-0.9.1.apk",
+        "https://gh-proxy.com/https://github.com/rifatrajbd/NestBox-An-Android-Emulator-Support-Lineage-OS/releases/download/v0.9.1/NestBox-0.9.1.apk",
+        "https://ghfast.top/https://github.com/rifatrajbd/NestBox-An-Android-Emulator-Support-Lineage-OS/releases/download/v0.9.1/NestBox-0.9.1.apk",
+        "https://github.com/rifatrajbd/NestBox-An-Android-Emulator-Support-Lineage-OS/releases/download/v0.9.1/NestBox-0.9.1.apk"
+      ],
+      "requirements": "安卓 10.0 以上 · arm64 · 至少 6GB 内存、8GB 空闲存储 · 每台虚拟机约占 6GB，系统包需另下载约 0.6–1.1GB · 手机触屏操作（无TV版）· 小米/红米首次需按应用内引导开自启动、电池不限制、锁定后台并用无线调试解除后台进程限制",
+      "changelog": "新增 NestBox 0.9.1，下载直连上游官方仓库。"
     }
   ]
 }
