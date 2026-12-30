@@ -379,6 +379,39 @@
       ],
       "requirements": "安卓 8.0 以上 · 通用包含 arm64 · 手机触屏操作（无TV版）· 安装应用时需允许安装未知应用",
       "changelog": "新增 Komi Store 1.9.4，下载直连上游仓库。"
+    },
+    {
+      "id": "screen-translator",
+      "name": "屏译",
+      "packageName": "com.gameocr.app",
+      "description": "屏幕实时翻译：点悬浮球翻整屏、框选划词，译文盖在原文上；也能翻视频声音出双语字幕。支持本机OCR与离线翻译，可接大模型。来源 GitHub ciddwd/overlay-translator 官方发布版，未改动官方签名。",
+      "versionCode": 21,
+      "versionName": "0.4.8",
+      "sizeBytes": 59200228,
+      "sha256": "11e1c3c9c1bb411a48180053ffa40146ff706529fb71f68dc4179ceacb44f083",
+      "platforms": [
+        "phone"
+      ],
+      "category": "工具",
+      "iconText": "屏译",
+      "color": "#1E88E5",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/screen-translator.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/screen-translator.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/screen-translator.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/screen-translator.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/screen-translator.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/screen-translator.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/screen-translator.png"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/ciddwd/overlay-translator/releases/download/v0.4.8/ScreenTranslator-0.4.8.apk",
+        "https://gh-proxy.com/https://github.com/ciddwd/overlay-translator/releases/download/v0.4.8/ScreenTranslator-0.4.8.apk",
+        "https://ghfast.top/https://github.com/ciddwd/overlay-translator/releases/download/v0.4.8/ScreenTranslator-0.4.8.apk",
+        "https://github.com/ciddwd/overlay-translator/releases/download/v0.4.8/ScreenTranslator-0.4.8.apk"
+      ],
+      "requirements": "安卓 8.0 以上 · arm64 · 手机触屏操作（无TV版）· 首次使用需允许悬浮窗和屏幕共享，视频翻译需安卓10以上",
+      "changelog": "新增屏译 0.4.8，下载直连上游仓库。"
     }
   ]
 }
