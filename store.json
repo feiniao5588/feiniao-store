@@ -443,6 +443,69 @@
       ],
       "requirements": "安卓 9.0 以上 · arm64 · 建议装备用手机 · 首次需开无障碍、通知读取、电池不限制并登录 Tailscale · 配对后助手有完整操作权限，银行支付等应用请先设为受保护",
       "changelog": "新增 DroidPod 1.2.1，下载直连上游官方仓库。"
+    },
+    {
+      "id": "tvbee-store",
+      "name": "TVBee 市场",
+      "packageName": "com.xingxuan.tv",
+      "description": "专为智能电视打造的大屏应用商店，免费、无广告、免登录，收录主流与开源电视应用，遥控器操作。来源 TVBee 官网（aitvbee/tvbee-store）官方发布版，未改动官方签名，下载直连上游官网不转存。",
+      "versionCode": 11,
+      "versionName": "1.6.2",
+      "sizeBytes": 6684059,
+      "sha256": "05535e35856fbb25558a99168e5acaca5339740779faf371f86e264a7ab43c43",
+      "changelog": "新增 TVBee 市场 1.6.2，下载直连上游官网。",
+      "iconText": "TVBee",
+      "color": "#FFB800",
+      "platforms": [
+        "tv"
+      ],
+      "apkUrls": [
+        "https://store.tvbee.net/update/tvbee-store.apk"
+      ],
+      "category": "工具",
+      "requirements": "安卓 6.0 以上 · 电视遥控器操作 · 安装应用时需允许安装未知应用",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/tvbee-store.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/tvbee-store.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/tvbee-store.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/tvbee-store.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/tvbee-store.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/tvbee-store.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/tvbee-store.png"
+      ]
+    },
+    {
+      "id": "tvbee-sender",
+      "name": "TVBee 助手",
+      "packageName": "app.tvbee.send",
+      "description": "电视装机与远程推送工具：4 位口令一键装应用、6 位码跨网远程推送、拼音搜索与应用管理，免费无广告免登录。来源 GitHub aitvbee/tvbee-sender 官方发布版，未改动官方签名，下载直连上游仓库不转存。",
+      "versionCode": 11,
+      "versionName": "1.1.0",
+      "sizeBytes": 2075050,
+      "sha256": "acec06cbde63156a22f40afc92734c71f7c2ee08ea2f17d2509c911301580a9c",
+      "changelog": "新增 TVBee 助手 1.1.0，下载直连上游官方仓库。",
+      "iconText": "TVBee",
+      "color": "#FFB800",
+      "platforms": [
+        "tv"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/aitvbee/tvbee-sender/releases/download/v1.1.0/TVBee-v1.1.0-tv.apk",
+        "https://gh-proxy.com/https://github.com/aitvbee/tvbee-sender/releases/download/v1.1.0/TVBee-v1.1.0-tv.apk",
+        "https://ghfast.top/https://github.com/aitvbee/tvbee-sender/releases/download/v1.1.0/TVBee-v1.1.0-tv.apk",
+        "https://github.com/aitvbee/tvbee-sender/releases/download/v1.1.0/TVBee-v1.1.0-tv.apk"
+      ],
+      "category": "工具",
+      "requirements": "安卓 4.4 以上 · 电视遥控器操作 · 安装应用时需允许安装未知应用 · 口令装机与远程推送需联网",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/tvbee-sender.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/tvbee-sender.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/tvbee-sender.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/tvbee-sender.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/tvbee-sender.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/tvbee-sender.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/tvbee-sender.png"
+      ]
     }
   ]
 }
