@@ -539,6 +539,33 @@
       ],
       "requirements": "安卓 10.0 以上 · arm64 · 至少 6GB 内存、8GB 空闲存储 · 每台虚拟机约占 6GB，系统包需另下载约 0.6–1.1GB · 手机触屏操作（无TV版）· 小米/红米首次需按应用内引导开自启动、电池不限制、锁定后台并用无线调试解除后台进程限制",
       "changelog": "新增 NestBox 0.9.1，下载直连上游官方仓库。"
+    },
+    {
+      "id": "andvm",
+      "name": "AndVM",
+      "packageName": "com.lerist.andvm",
+      "versionCode": 15,
+      "versionName": "0.0.12 BETA",
+      "sizeBytes": 183814728,
+      "sha256": "9516be44ae423454702fca9fe2726dc3ae44e3a9a4b5c6c7132c23754143297a",
+      "platforms": [
+        "phone"
+      ],
+      "category": "工具",
+      "iconText": "AndVM",
+      "color": "#7C5CFF",
+      "description": "国产安卓虚拟机（闭源 Beta，非开源）：免刷机免解锁，在手机里跑安卓10–17的AOSP/LineageOS/PixelOS等系统，带ROM市场、快照、虚拟机内Recovery刷Magisk、ADB直连。下载直连上游官方仓库，不转存不克隆。仍是Beta，有无声/闪屏/重启等兼容问题反馈；权限较重（含全部文件访问、定位、摄像头、录音），不要在虚拟机里登银行和重要账号，也不要给全部文件权限。",
+      "requirements": "安卓10以上、arm64手机（小米10s符合，Vivo X23不符合）；仅手机触屏，无TV版；安装包约175MB，虚拟机系统另需下载占用存储。",
+      "changelog": "新增 AndVM 0.0.12 BETA，下载直连上游官方仓库。",
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/AndVM-Dev/AndVM/releases/download/V0.0.12_BETA/AndVM-release.apk",
+        "https://gh-proxy.com/https://github.com/AndVM-Dev/AndVM/releases/download/V0.0.12_BETA/AndVM-release.apk",
+        "https://ghfast.top/https://github.com/AndVM-Dev/AndVM/releases/download/V0.0.12_BETA/AndVM-release.apk",
+        "https://github.com/AndVM-Dev/AndVM/releases/download/V0.0.12_BETA/AndVM-release.apk"
+      ],
+      "iconUrls": [
+        "https://andvm.cn/assets/andvm-icon.webp"
+      ]
     }
   ]
 }
