@@ -418,10 +418,10 @@
       "name": "DroidPod",
       "packageName": "me.hyunseob.droidpod",
       "description": "把备用安卓手机变成 AI 助手可远程操作的 MCP 服务器：打开应用、读屏幕、点击输入、读通知并回复、自带浏览器上网办事，无需电脑和 root。来源 GitHub HyunSeob/droidpod 官方发布版，未改动官方签名，下载直连上游不转存。",
-      "versionCode": 37,
-      "versionName": "1.2.1",
-      "sizeBytes": 205662685,
-      "sha256": "04e6498f80ae20c8369bed3fa27928af9412acebb6bd28c843da7f8a929cb9a7",
+      "versionCode": 39,
+      "versionName": "1.3.1",
+      "sizeBytes": 205662765,
+      "sha256": "82b38c776228b204240ce3c1173d58570fc51786e0437160fbf25d62a7303666",
       "platforms": [
         "phone"
       ],
@@ -429,20 +429,20 @@
       "iconText": "Droid",
       "color": "#3DDC84",
       "iconUrls": [
-        "https://ghproxy.net/https://github.com/HyunSeob/droidpod/raw/v1.2.1/docs/assets/droidpod-icon.png",
-        "https://gh-proxy.com/https://github.com/HyunSeob/droidpod/raw/v1.2.1/docs/assets/droidpod-icon.png",
-        "https://cdn.jsdmirror.cn/gh/HyunSeob/droidpod@v1.2.1/docs/assets/droidpod-icon.png",
-        "https://cdn.jsdelivr.net/gh/HyunSeob/droidpod@v1.2.1/docs/assets/droidpod-icon.png",
-        "https://raw.githubusercontent.com/HyunSeob/droidpod/v1.2.1/docs/assets/droidpod-icon.png"
+        "https://ghproxy.net/https://github.com/HyunSeob/droidpod/raw/v1.3.1/docs/assets/droidpod-icon.png",
+        "https://gh-proxy.com/https://github.com/HyunSeob/droidpod/raw/v1.3.1/docs/assets/droidpod-icon.png",
+        "https://cdn.jsdmirror.cn/gh/HyunSeob/droidpod@v1.3.1/docs/assets/droidpod-icon.png",
+        "https://cdn.jsdelivr.net/gh/HyunSeob/droidpod@v1.3.1/docs/assets/droidpod-icon.png",
+        "https://raw.githubusercontent.com/HyunSeob/droidpod/v1.3.1/docs/assets/droidpod-icon.png"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/HyunSeob/droidpod/releases/download/v1.2.1/droidpod-v1.2.1.apk",
-        "https://gh-proxy.com/https://github.com/HyunSeob/droidpod/releases/download/v1.2.1/droidpod-v1.2.1.apk",
-        "https://ghfast.top/https://github.com/HyunSeob/droidpod/releases/download/v1.2.1/droidpod-v1.2.1.apk",
-        "https://github.com/HyunSeob/droidpod/releases/download/v1.2.1/droidpod-v1.2.1.apk"
+        "https://ghproxy.net/https://github.com/HyunSeob/droidpod/releases/download/v1.3.1/droidpod-v1.3.1.apk",
+        "https://gh-proxy.com/https://github.com/HyunSeob/droidpod/releases/download/v1.3.1/droidpod-v1.3.1.apk",
+        "https://ghfast.top/https://github.com/HyunSeob/droidpod/releases/download/v1.3.1/droidpod-v1.3.1.apk",
+        "https://github.com/HyunSeob/droidpod/releases/download/v1.3.1/droidpod-v1.3.1.apk"
       ],
       "requirements": "安卓 9.0 以上 · arm64 · 建议装备用手机 · 首次需开无障碍、通知读取、电池不限制并登录 Tailscale · 配对后助手有完整操作权限，银行支付等应用请先设为受保护",
-      "changelog": "新增 DroidPod 1.2.1，下载直连上游官方仓库。"
+      "changelog": "跟随上游更新到 1.3.1，下载直连上游仓库。"
     },
     {
       "id": "tvbee-store",
@@ -479,21 +479,21 @@
       "name": "TVBee 助手",
       "packageName": "app.tvbee.send",
       "description": "电视装机与远程推送工具：4 位口令一键装应用、6 位码跨网远程推送、拼音搜索与应用管理，免费无广告免登录。来源 GitHub aitvbee/tvbee-sender 官方发布版，未改动官方签名，下载直连上游仓库不转存。",
-      "versionCode": 11,
-      "versionName": "1.1.0",
-      "sizeBytes": 2075050,
-      "sha256": "acec06cbde63156a22f40afc92734c71f7c2ee08ea2f17d2509c911301580a9c",
-      "changelog": "新增 TVBee 助手 1.1.0，下载直连上游官方仓库。",
+      "versionCode": 15,
+      "versionName": "1.2.3",
+      "sizeBytes": 2092847,
+      "sha256": "1ce3910b08d349e0b6fea467115633533d2b1e237dea008e53634088da9824d0",
+      "changelog": "跟随上游更新到 1.2.3，下载直连上游仓库。",
       "iconText": "TVBee",
       "color": "#FFB800",
       "platforms": [
         "tv"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/aitvbee/tvbee-sender/releases/download/v1.1.0/TVBee-v1.1.0-tv.apk",
-        "https://gh-proxy.com/https://github.com/aitvbee/tvbee-sender/releases/download/v1.1.0/TVBee-v1.1.0-tv.apk",
-        "https://ghfast.top/https://github.com/aitvbee/tvbee-sender/releases/download/v1.1.0/TVBee-v1.1.0-tv.apk",
-        "https://github.com/aitvbee/tvbee-sender/releases/download/v1.1.0/TVBee-v1.1.0-tv.apk"
+        "https://ghproxy.net/https://github.com/aitvbee/tvbee-sender/releases/download/v1.2.3/TVBee-v1.2.3-tv.apk",
+        "https://gh-proxy.com/https://github.com/aitvbee/tvbee-sender/releases/download/v1.2.3/TVBee-v1.2.3-tv.apk",
+        "https://ghfast.top/https://github.com/aitvbee/tvbee-sender/releases/download/v1.2.3/TVBee-v1.2.3-tv.apk",
+        "https://github.com/aitvbee/tvbee-sender/releases/download/v1.2.3/TVBee-v1.2.3-tv.apk"
       ],
       "category": "工具",
       "requirements": "安卓 4.4 以上 · 电视遥控器操作 · 安装应用时需允许安装未知应用 · 口令装机与远程推送需联网",
