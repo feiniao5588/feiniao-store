@@ -566,6 +566,68 @@
       "iconUrls": [
         "https://andvm.cn/assets/andvm-icon.webp"
       ]
+    },
+    {
+      "id": "shizuku",
+      "name": "Shizuku",
+      "packageName": "moe.shizuku.privileged.api",
+      "description": "给其他应用提供系统级 API 权限的工具（开源，RikkaApps 官方发布版）：免 root，靠无线调试或电脑 adb 启动一个 shell 权限服务，授权过的应用才能使用。是 Shizzi 透明共享热点的必需配套，先装它、配对启动后再装 Shizzi。下载直连上游官方仓库，不克隆不转存。",
+      "versionCode": 1086,
+      "versionName": "13.6.0.r1086.2650830c",
+      "sizeBytes": 2571773,
+      "sha256": "6e273ab0e991c4e79bc8b1bbb9b9dd739ccac1a8712a541a214078886b7b790f",
+      "platforms": [
+        "phone"
+      ],
+      "category": "工具",
+      "iconText": "Shizuku",
+      "color": "#3DDC84",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/RikkaApps/Shizuku/raw/v13.6.0/manager/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+        "https://gh-proxy.com/https://github.com/RikkaApps/Shizuku/raw/v13.6.0/manager/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+        "https://cdn.jsdmirror.cn/gh/RikkaApps/Shizuku@v13.6.0/manager/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+        "https://cdn.jsdelivr.net/gh/RikkaApps/Shizuku@v13.6.0/manager/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+        "https://raw.githubusercontent.com/RikkaApps/Shizuku/v13.6.0/manager/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/RikkaApps/Shizuku/releases/download/v13.6.0/shizuku-v13.6.0.r1086.2650830c-release.apk",
+        "https://gh-proxy.com/https://github.com/RikkaApps/Shizuku/releases/download/v13.6.0/shizuku-v13.6.0.r1086.2650830c-release.apk",
+        "https://ghfast.top/https://github.com/RikkaApps/Shizuku/releases/download/v13.6.0/shizuku-v13.6.0.r1086.2650830c-release.apk",
+        "https://github.com/RikkaApps/Shizuku/releases/download/v13.6.0/shizuku-v13.6.0.r1086.2650830c-release.apk"
+      ],
+      "requirements": "安卓 7.0 以上 · 首次需开开发者选项和无线调试配对启动（小米另开 USB 调试安全设置）· 重启手机后需重新启动（安卓13+连受信任 Wi-Fi 可开机自启）· 电池设无限制 · 只授权给信任的应用",
+      "changelog": "新增 Shizuku 13.6.0，下载直连上游官方仓库，随上游跟随更新。"
+    },
+    {
+      "id": "shizzi",
+      "name": "Shizzi",
+      "packageName": "dev.shizzi",
+      "description": "免 root 把手机热点做成透明代理出口（开源，MIT）：靠 Shizuku 权限建测试网络并设为热点上游，连热点的设备不用逐台填代理，直接走手机 VPN 出口；VPN 掉线会停热点防直连泄露。来源 GitHub carlelieser/shizzi 官方发布版，未改动官方签名，下载直连上游不克隆不转存。项目较新（2026年8月建仓），小米/vivo 未实测，厂商系统可能不兼容。",
+      "versionCode": 8,
+      "versionName": "0.6.0",
+      "sizeBytes": 16054175,
+      "sha256": "66248c033867eac6b381ded4263268893d1826202f2d9334eafff6367cf452a5",
+      "platforms": [
+        "phone"
+      ],
+      "category": "工具",
+      "iconText": "Shizzi",
+      "color": "#4C8DFF",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/carlelieser/shizzi/raw/v0.6.0/docs/assets/icon.png",
+        "https://gh-proxy.com/https://github.com/carlelieser/shizzi/raw/v0.6.0/docs/assets/icon.png",
+        "https://cdn.jsdmirror.cn/gh/carlelieser/shizzi@v0.6.0/docs/assets/icon.png",
+        "https://cdn.jsdelivr.net/gh/carlelieser/shizzi@v0.6.0/docs/assets/icon.png",
+        "https://raw.githubusercontent.com/carlelieser/shizzi/v0.6.0/docs/assets/icon.png"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/carlelieser/shizzi/releases/download/v0.6.0/app-release.apk",
+        "https://gh-proxy.com/https://github.com/carlelieser/shizzi/releases/download/v0.6.0/app-release.apk",
+        "https://ghfast.top/https://github.com/carlelieser/shizzi/releases/download/v0.6.0/app-release.apk",
+        "https://github.com/carlelieser/shizzi/releases/download/v0.6.0/app-release.apk"
+      ],
+      "requirements": "安卓 11 以上（安卓13+直接可用）· arm64/32位ARM · 必须先装 Shizuku 13.6.0+ 并无线调试启动 · VPN 须覆盖全部应用（关分应用代理）· 建议 VPN 设置选 Always · 电池设无限制 · 仅手机，无TV版",
+      "changelog": "新增 Shizzi 0.6.0，下载直连上游官方仓库，随上游跟随更新。"
     }
   ]
 }
