@@ -7,24 +7,24 @@
       "name": "飞鸟应用商店TV",
       "packageName": "com.feiniao.store",
       "description": "飞鸟自用应用商店，可安装、更新、打开应用",
-      "versionCode": 15,
-      "versionName": "1.7.0",
-      "sizeBytes": 561909,
-      "sha256": "3926cde5b0a6c896391c927cd5fc3d4cb2a28160cd5966ff43b6c47cda3f19e8",
-      "changelog": "支持同时下载/更新多个应用：最多同时下3个、其余排队，每个应用各自进度可单独暂停/取消，全部更新改为并发下载，安装器逐个弹出确认。",
+      "versionCode": 16,
+      "versionName": "1.8.0",
+      "sizeBytes": 569300,
+      "sha256": "d5414f4040a8f4fe04a687c7f0a606ce248af95a912cb87a192ec2d25a31ba15",
+      "changelog": "目录和图标缓存到本地，打开秒显、不用每次联网更新（12小时过期后台刷新，手动刷新强制更新）；工具分类按用途细分（网络代理/系统工具/应用商店/浏览器与输入/虚拟机/远程控制/翻译/电视工具）；应用卡片式展现；下载走前台服务后台不断线、通知看进度；设置里可打开下载文件位置目录；多个应用更新时已下好的显示「等待安装」，逐个弹出安装。",
       "iconText": "商店",
       "color": "#E85D2A",
       "platforms": [
         "tv"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-tv-v1.7.0.apk",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-tv-v1.7.0.apk",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.7.0.apk",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.7.0.apk",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.7.0.apk",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.7.0.apk",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.7.0.apk"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-tv-v1.8.0.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-tv-v1.8.0.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.8.0.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.8.0.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.8.0.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.8.0.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.8.0.apk"
       ],
       "category": "系统",
       "requirements": "安卓 5.0 以上 · 电视遥控器操作",
@@ -43,24 +43,24 @@
       "name": "飞鸟应用商店",
       "packageName": "com.feiniao.store.phone",
       "description": "飞鸟自用应用商店，可安装、更新、打开应用",
-      "versionCode": 15,
-      "versionName": "1.7.0",
-      "sizeBytes": 561915,
-      "sha256": "df54fd098a717a239ed1f362451eb4f98225e1baded81032de582dc2f896d107",
-      "changelog": "支持同时下载/更新多个应用：最多同时下3个、其余排队，每个应用各自进度可单独暂停/取消，全部更新改为并发下载，安装器逐个弹出确认。",
+      "versionCode": 16,
+      "versionName": "1.8.0",
+      "sizeBytes": 569302,
+      "sha256": "22ba7b82a91bb543eea5c8236b5b20d7be60a37b7ef7b0bbc14886c20b2e3761",
+      "changelog": "目录和图标缓存到本地，打开秒显、不用每次联网更新（12小时过期后台刷新，手动刷新强制更新）；工具分类按用途细分（网络代理/系统工具/应用商店/浏览器与输入/虚拟机/远程控制/翻译/电视工具）；应用卡片式展现；下载走前台服务后台不断线、通知看进度；设置里可打开下载文件位置目录；多个应用更新时已下好的显示「等待安装」，逐个弹出安装。",
       "iconText": "商店",
       "color": "#0E9F8A",
       "platforms": [
         "phone"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-phone-v1.7.0.apk",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-phone-v1.7.0.apk",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.7.0.apk",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.7.0.apk",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.7.0.apk",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.7.0.apk",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.7.0.apk"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-phone-v1.8.0.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-phone-v1.8.0.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.8.0.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.8.0.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.8.0.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.8.0.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.8.0.apk"
       ],
       "category": "系统",
       "requirements": "安卓 5.0 以上 · 手机触屏操作",
@@ -80,24 +80,24 @@
     "name": "飞鸟应用商店TV",
     "packageName": "com.feiniao.store",
     "description": "飞鸟自用应用商店，可安装、更新、打开应用",
-    "versionCode": 14,
-    "versionName": "1.6.0",
-    "sizeBytes": 561114,
-    "sha256": "e8d5019dfe1920d129cda79fe2d5916759399cc188d7eeac0f25cf0736b1a6b7",
-    "changelog": "TV版网格排布+分类、真实图标、断点续传、装后自动删除安装包；应用清单/分类/图标全部云端更新。",
+    "versionCode": 16,
+    "versionName": "1.8.0",
+    "sizeBytes": 569300,
+    "sha256": "d5414f4040a8f4fe04a687c7f0a606ce248af95a912cb87a192ec2d25a31ba15",
+    "changelog": "目录和图标缓存到本地，打开秒显、不用每次联网更新（12小时过期后台刷新，手动刷新强制更新）；工具分类按用途细分（网络代理/系统工具/应用商店/浏览器与输入/虚拟机/远程控制/翻译/电视工具）；应用卡片式展现；下载走前台服务后台不断线、通知看进度；设置里可打开下载文件位置目录；多个应用更新时已下好的显示「等待安装」，逐个弹出安装。",
     "iconText": "商店",
     "color": "#E85D2A",
     "platforms": [
       "tv"
     ],
     "apkUrls": [
-      "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-tv-v1.6.0.apk",
-      "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-tv-v1.6.0.apk",
-      "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.6.0.apk",
-      "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.6.0.apk",
-      "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.6.0.apk",
-      "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.6.0.apk",
-      "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.6.0.apk"
+      "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-tv-v1.8.0.apk",
+      "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-tv-v1.8.0.apk",
+      "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.8.0.apk",
+      "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.8.0.apk",
+      "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.8.0.apk",
+      "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.8.0.apk",
+      "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.8.0.apk"
     ],
     "category": "系统",
     "requirements": "安卓 5.0 以上 · 电视遥控器操作",
@@ -182,7 +182,8 @@
         "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/feiniao-lock.png",
         "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/feiniao-lock.png",
         "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/feiniao-lock.png"
-      ]
+      ],
+      "subcategory": "系统工具"
     },
     {
       "id": "chrome",
@@ -212,7 +213,8 @@
         "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/chrome.png",
         "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/chrome.png",
         "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/chrome.png"
-      ]
+      ],
+      "subcategory": "浏览器与输入"
     },
     {
       "id": "feiniao-tetris",
@@ -282,7 +284,8 @@
         "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/usque.png",
         "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/usque.png",
         "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/usque.png"
-      ]
+      ],
+      "subcategory": "网络代理"
     },
     {
       "id": "v2rayng",
@@ -315,7 +318,8 @@
         "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/v2rayng.png",
         "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/v2rayng.png",
         "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/v2rayng.png"
-      ]
+      ],
+      "subcategory": "网络代理"
     },
     {
       "id": "gboard",
@@ -345,7 +349,8 @@
         "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/gboard.png",
         "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/gboard.png",
         "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/gboard.png"
-      ]
+      ],
+      "subcategory": "浏览器与输入"
     },
     {
       "id": "komi-store",
@@ -378,7 +383,8 @@
         "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4.apk"
       ],
       "requirements": "安卓 8.0 以上 · 通用包含 arm64 · 手机触屏操作（无TV版）· 安装应用时需允许安装未知应用",
-      "changelog": "新增 Komi Store 1.9.4，下载直连上游仓库。"
+      "changelog": "新增 Komi Store 1.9.4，下载直连上游仓库。",
+      "subcategory": "应用商店"
     },
     {
       "id": "screen-translator",
@@ -411,7 +417,8 @@
         "https://github.com/ciddwd/overlay-translator/releases/download/v0.4.8/ScreenTranslator-0.4.8.apk"
       ],
       "requirements": "安卓 8.0 以上 · arm64 · 手机触屏操作（无TV版）· 首次使用需允许悬浮窗和屏幕共享，视频翻译需安卓10以上",
-      "changelog": "新增屏译 0.4.8，下载直连上游仓库。"
+      "changelog": "新增屏译 0.4.8，下载直连上游仓库。",
+      "subcategory": "翻译"
     },
     {
       "id": "droidpod",
@@ -442,7 +449,8 @@
         "https://github.com/HyunSeob/droidpod/releases/download/v1.3.1/droidpod-v1.3.1.apk"
       ],
       "requirements": "安卓 9.0 以上 · arm64 · 建议装备用手机 · 首次需开无障碍、通知读取、电池不限制并登录 Tailscale · 配对后助手有完整操作权限，银行支付等应用请先设为受保护",
-      "changelog": "跟随上游更新到 1.3.1，下载直连上游仓库。"
+      "changelog": "跟随上游更新到 1.3.1，下载直连上游仓库。",
+      "subcategory": "远程控制"
     },
     {
       "id": "tvbee-store",
@@ -472,7 +480,8 @@
         "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/tvbee-store.png",
         "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/tvbee-store.png",
         "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/tvbee-store.png"
-      ]
+      ],
+      "subcategory": "电视工具"
     },
     {
       "id": "tvbee-sender",
@@ -505,7 +514,8 @@
         "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/tvbee-sender.png",
         "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/tvbee-sender.png",
         "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/tvbee-sender.png"
-      ]
+      ],
+      "subcategory": "远程控制"
     },
     {
       "id": "nestbox",
@@ -538,7 +548,8 @@
         "https://github.com/rifatrajbd/NestBox-An-Android-Emulator-Support-Lineage-OS/releases/download/v0.9.1/NestBox-0.9.1.apk"
       ],
       "requirements": "安卓 10.0 以上 · arm64 · 至少 6GB 内存、8GB 空闲存储 · 每台虚拟机约占 6GB，系统包需另下载约 0.6–1.1GB · 手机触屏操作（无TV版）· 小米/红米首次需按应用内引导开自启动、电池不限制、锁定后台并用无线调试解除后台进程限制",
-      "changelog": "新增 NestBox 0.9.1，下载直连上游官方仓库。"
+      "changelog": "新增 NestBox 0.9.1，下载直连上游官方仓库。",
+      "subcategory": "虚拟机"
     },
     {
       "id": "andvm",
@@ -565,7 +576,8 @@
       ],
       "iconUrls": [
         "https://andvm.cn/assets/andvm-icon.webp"
-      ]
+      ],
+      "subcategory": "虚拟机"
     },
     {
       "id": "shizuku",
@@ -596,7 +608,8 @@
         "https://github.com/RikkaApps/Shizuku/releases/download/v13.6.0/shizuku-v13.6.0.r1086.2650830c-release.apk"
       ],
       "requirements": "安卓 7.0 以上 · 首次需开开发者选项和无线调试配对启动（小米另开 USB 调试安全设置）· 重启手机后需重新启动（安卓13+连受信任 Wi-Fi 可开机自启）· 电池设无限制 · 只授权给信任的应用",
-      "changelog": "新增 Shizuku 13.6.0，下载直连上游官方仓库，随上游跟随更新。"
+      "changelog": "新增 Shizuku 13.6.0，下载直连上游官方仓库，随上游跟随更新。",
+      "subcategory": "系统工具"
     },
     {
       "id": "shizzi",
@@ -627,7 +640,8 @@
         "https://github.com/carlelieser/shizzi/releases/download/v0.6.0/app-release.apk"
       ],
       "requirements": "安卓 11 以上（安卓13+直接可用）· arm64/32位ARM · 必须先装 Shizuku 13.6.0+ 并无线调试启动 · VPN 须覆盖全部应用（关分应用代理）· 建议 VPN 设置选 Always · 电池设无限制 · 仅手机，无TV版",
-      "changelog": "新增 Shizzi 0.6.0，下载直连上游官方仓库，随上游跟随更新。"
+      "changelog": "新增 Shizzi 0.6.0，下载直连上游官方仓库，随上游跟随更新。",
+      "subcategory": "网络代理"
     }
   ]
 }
