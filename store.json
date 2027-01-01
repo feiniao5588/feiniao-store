@@ -391,10 +391,10 @@
       "name": "屏译",
       "packageName": "com.gameocr.app",
       "description": "屏幕实时翻译：点悬浮球翻整屏、框选划词，译文盖在原文上；也能翻视频声音出双语字幕。支持本机OCR与离线翻译，可接大模型。来源 GitHub ciddwd/overlay-translator 官方发布版，未改动官方签名。",
-      "versionCode": 21,
-      "versionName": "0.4.8",
-      "sizeBytes": 59200228,
-      "sha256": "11e1c3c9c1bb411a48180053ffa40146ff706529fb71f68dc4179ceacb44f083",
+      "versionCode": 22,
+      "versionName": "0.4.9",
+      "sizeBytes": 64042752,
+      "sha256": "510483d9c4a2e03269486dd694ca2ab5afcf51d3a5836e70ef63d4023c6cd1f4",
       "platforms": [
         "phone"
       ],
@@ -411,13 +411,13 @@
         "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/screen-translator.png"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/ciddwd/overlay-translator/releases/download/v0.4.8/ScreenTranslator-0.4.8.apk",
-        "https://gh-proxy.com/https://github.com/ciddwd/overlay-translator/releases/download/v0.4.8/ScreenTranslator-0.4.8.apk",
-        "https://ghfast.top/https://github.com/ciddwd/overlay-translator/releases/download/v0.4.8/ScreenTranslator-0.4.8.apk",
-        "https://github.com/ciddwd/overlay-translator/releases/download/v0.4.8/ScreenTranslator-0.4.8.apk"
+        "https://ghproxy.net/https://github.com/ciddwd/overlay-translator/releases/download/v0.4.9/ScreenTranslator-0.4.9.apk",
+        "https://gh-proxy.com/https://github.com/ciddwd/overlay-translator/releases/download/v0.4.9/ScreenTranslator-0.4.9.apk",
+        "https://ghfast.top/https://github.com/ciddwd/overlay-translator/releases/download/v0.4.9/ScreenTranslator-0.4.9.apk",
+        "https://github.com/ciddwd/overlay-translator/releases/download/v0.4.9/ScreenTranslator-0.4.9.apk"
       ],
       "requirements": "安卓 8.0 以上 · arm64 · 手机触屏操作（无TV版）· 首次使用需允许悬浮窗和屏幕共享，视频翻译需安卓10以上",
-      "changelog": "新增屏译 0.4.8，下载直连上游仓库。",
+      "changelog": "跟随上游更新到 0.4.9，下载直连上游仓库。",
       "subcategory": "翻译"
     },
     {
@@ -457,11 +457,11 @@
       "name": "TVBee 市场",
       "packageName": "com.xingxuan.tv",
       "description": "专为智能电视打造的大屏应用商店，免费、无广告、免登录，收录主流与开源电视应用，遥控器操作。来源 TVBee 官网（aitvbee/tvbee-store）官方发布版，未改动官方签名，下载直连上游官网不转存。",
-      "versionCode": 11,
-      "versionName": "1.6.2",
-      "sizeBytes": 6684059,
-      "sha256": "05535e35856fbb25558a99168e5acaca5339740779faf371f86e264a7ab43c43",
-      "changelog": "新增 TVBee 市场 1.6.2，下载直连上游官网。",
+      "versionCode": 13,
+      "versionName": "1.7.1",
+      "sizeBytes": 6877799,
+      "sha256": "4d78ba60405416b39c5e7be50057a116b3805872a81b1e7a78a84a02bd3f5d2f",
+      "changelog": "跟随上游更新到 1.7.1，下载直连上游官网。",
       "iconText": "TVBee",
       "color": "#FFB800",
       "platforms": [
@@ -555,10 +555,10 @@
       "id": "andvm",
       "name": "AndVM",
       "packageName": "com.lerist.andvm",
-      "versionCode": 15,
-      "versionName": "0.0.12 BETA",
-      "sizeBytes": 183814728,
-      "sha256": "9516be44ae423454702fca9fe2726dc3ae44e3a9a4b5c6c7132c23754143297a",
+      "versionCode": 17,
+      "versionName": "0.0.13 BETA",
+      "sizeBytes": 175737623,
+      "sha256": "c79c14814dcc07e606bd20f653360a4fef94b2963cf6ee0e71245bb50b5ef5fd",
       "platforms": [
         "phone"
       ],
@@ -567,12 +567,12 @@
       "color": "#7C5CFF",
       "description": "国产安卓虚拟机（闭源 Beta，非开源）：免刷机免解锁，在手机里跑安卓10–17的AOSP/LineageOS/PixelOS等系统，带ROM市场、快照、虚拟机内Recovery刷Magisk、ADB直连。下载直连上游官方仓库，不转存不克隆。仍是Beta，有无声/闪屏/重启等兼容问题反馈；权限较重（含全部文件访问、定位、摄像头、录音），不要在虚拟机里登银行和重要账号，也不要给全部文件权限。",
       "requirements": "安卓10以上、arm64手机（小米10s符合，Vivo X23不符合）；仅手机触屏，无TV版；安装包约175MB，虚拟机系统另需下载占用存储。",
-      "changelog": "新增 AndVM 0.0.12 BETA，下载直连上游官方仓库。",
+      "changelog": "跟随上游更新到 0.0.13 BETA，下载直连上游仓库。",
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/AndVM-Dev/AndVM/releases/download/V0.0.12_BETA/AndVM-release.apk",
-        "https://gh-proxy.com/https://github.com/AndVM-Dev/AndVM/releases/download/V0.0.12_BETA/AndVM-release.apk",
-        "https://ghfast.top/https://github.com/AndVM-Dev/AndVM/releases/download/V0.0.12_BETA/AndVM-release.apk",
-        "https://github.com/AndVM-Dev/AndVM/releases/download/V0.0.12_BETA/AndVM-release.apk"
+        "https://ghproxy.net/https://github.com/AndVM-Dev/AndVM/releases/download/V0.0.13_BETA/AndVM-release.apk",
+        "https://gh-proxy.com/https://github.com/AndVM-Dev/AndVM/releases/download/V0.0.13_BETA/AndVM-release.apk",
+        "https://ghfast.top/https://github.com/AndVM-Dev/AndVM/releases/download/V0.0.13_BETA/AndVM-release.apk",
+        "https://github.com/AndVM-Dev/AndVM/releases/download/V0.0.13_BETA/AndVM-release.apk"
       ],
       "iconUrls": [
         "https://andvm.cn/assets/andvm-icon.webp"
