@@ -642,6 +642,38 @@
       "requirements": "安卓 11 以上（安卓13+直接可用）· arm64/32位ARM · 必须先装 Shizuku 13.6.0+ 并无线调试启动 · VPN 须覆盖全部应用（关分应用代理）· 建议 VPN 设置选 Always · 电池设无限制 · 仅手机，无TV版",
       "changelog": "新增 Shizzi 0.6.0，下载直连上游官方仓库，随上游跟随更新。",
       "subcategory": "网络代理"
+    },
+    {
+      "id": "duckduckgo",
+      "name": "DuckDuckGo 浏览器",
+      "packageName": "com.duckduckgo.mobile.android",
+      "description": "注重隐私的浏览器（开源，Apache-2.0，DuckDuckGo 官方发布版）：私密搜索不保存搜索记录、不做个性化推荐，内置追踪器拦截，Fire Button 可一键清除标签页与浏览数据。注意它不是 VPN，网站仍能看到真实 IP 和大概地区；拦截追踪器可能让个别网站的登录或验证码失效，那时换 Chrome 打开。下载直连上游官方仓库 duckduckgo/Android，不克隆不转存。",
+      "versionCode": 53080000,
+      "versionName": "5.308.0",
+      "sizeBytes": 81247929,
+      "sha256": "36d43ce88d40d7904faef36cfbd532b8b501b548495195f33667e2f763da26ac",
+      "platforms": [
+        "phone"
+      ],
+      "category": "工具",
+      "iconText": "DuckDuckGo",
+      "color": "#DE5833",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/duckduckgo/Android/raw/5.308.0/app/src/main/ic_launcher-web.png",
+        "https://gh-proxy.com/https://github.com/duckduckgo/Android/raw/5.308.0/app/src/main/ic_launcher-web.png",
+        "https://cdn.jsdmirror.cn/gh/duckduckgo/Android@5.308.0/app/src/main/ic_launcher-web.png",
+        "https://cdn.jsdelivr.net/gh/duckduckgo/Android@5.308.0/app/src/main/ic_launcher-web.png",
+        "https://raw.githubusercontent.com/duckduckgo/Android/5.308.0/app/src/main/ic_launcher-web.png"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/duckduckgo/Android/releases/download/5.308.0/duckduckgo-5.308.0-play-release.apk",
+        "https://gh-proxy.com/https://github.com/duckduckgo/Android/releases/download/5.308.0/duckduckgo-5.308.0-play-release.apk",
+        "https://ghfast.top/https://github.com/duckduckgo/Android/releases/download/5.308.0/duckduckgo-5.308.0-play-release.apk",
+        "https://github.com/duckduckgo/Android/releases/download/5.308.0/duckduckgo-5.308.0-play-release.apk"
+      ],
+      "requirements": "安卓 9.0 以上 · 仅手机版（无 TV 版）· 通用包支持 arm64 · 约 78MB，建议 WiFi 下载 · 若手机里已有其他来源的 DuckDuckGo 且签名不一致，系统会拒绝覆盖安装，需先卸载旧版",
+      "changelog": "新增 DuckDuckGo 浏览器 5.308.0，下载直连上游官方仓库，随上游跟随更新。",
+      "subcategory": "浏览器与输入"
     }
   ]
 }
