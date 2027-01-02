@@ -253,6 +253,52 @@
       ]
     },
     {
+      "id": "childhood-arcade-arm32",
+      "name": "童年游戏厅（32位通用）",
+      "packageName": "org.childhood.hall",
+      "description": "安卓电视童年游戏厅（GitHub TT-csk/childhood-arcade 官方发布版）：卡带式游戏库，支持红白机 FC、超级任天堂 SFC、世嘉 MD、GBA 和街机，遥控器选游戏，手柄、摇杆、键盘或手机扫码当手柄，最多四人，带中文金手指、即时存档、CRT/LCD 等画面滤镜。重要：安装包不内置游戏，首次打开游戏库为空，需自己添加有权使用的游戏文件，可从 U 盘、电视文件夹、手机扫码发送或局域网 NAS 导入。下载直连上游官方仓库，不克隆不转存。这是 32 位版，不知道电视位数先装这个，兼容面更广。",
+      "versionCode": 349,
+      "versionName": "3.0.49",
+      "sizeBytes": 111606992,
+      "sha256": "e6c4a5ae5b97138f16315b258cb655af1a87e2ebf8cd812f7db654e9f2ed1f52",
+      "changelog": "新增童年游戏厅 3.0.49 32位版，下载直连上游官方仓库，随上游跟随更新。安装包不内置游戏，需自己添加游戏文件。",
+      "iconText": "童年",
+      "color": "#E85D2A",
+      "platforms": [
+        "tv"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.49-349/childhood-hall-3.0.49-release-arm32.apk",
+        "https://gh-proxy.com/https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.49-349/childhood-hall-3.0.49-release-arm32.apk",
+        "https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.49-349/childhood-hall-3.0.49-release-arm32.apk"
+      ],
+      "category": "游戏",
+      "requirements": "安卓 5.0 以上 ARM 电视/盒子 · 32位 armeabi-v7a，不知道位数先装这个 · 约 106MiB，建议电视留足空间 · 首次需允许访问 U 盘/存储添加游戏 · 不内置游戏，需自备游戏文件 · 手机当手柄需与电视同一局域网"
+    },
+    {
+      "id": "childhood-arcade-arm64",
+      "name": "童年游戏厅（64位）",
+      "packageName": "org.childhood.hall",
+      "description": "安卓电视童年游戏厅（GitHub TT-csk/childhood-arcade 官方发布版）：卡带式游戏库，支持红白机 FC、超级任天堂 SFC、世嘉 MD、GBA 和街机，遥控器选游戏，手柄、摇杆、键盘或手机扫码当手柄，最多四人，带中文金手指、即时存档、CRT/LCD 等画面滤镜。重要：安装包不内置游戏，首次打开游戏库为空，需自己添加有权使用的游戏文件，可从 U 盘、电视文件夹、手机扫码发送或局域网 NAS 导入。下载直连上游官方仓库，不克隆不转存。这是 64 位版，只适合 64 位安卓电视/盒子；32 位电视装不上，装不上就换 32 位通用版。两个版本包名相同，不要同时装。",
+      "versionCode": 349,
+      "versionName": "3.0.49",
+      "sizeBytes": 118131894,
+      "sha256": "d145fe141aed9107528024898d33b9f708952c68f20d02261054007e742185f9",
+      "changelog": "新增童年游戏厅 3.0.49 64位版，下载直连上游官方仓库，随上游跟随更新。安装包不内置游戏，需自己添加游戏文件。",
+      "iconText": "童年",
+      "color": "#7C3AED",
+      "platforms": [
+        "tv"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.49-349/childhood-hall-3.0.49-release-arm64.apk",
+        "https://gh-proxy.com/https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.49-349/childhood-hall-3.0.49-release-arm64.apk",
+        "https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.49-349/childhood-hall-3.0.49-release-arm64.apk"
+      ],
+      "category": "游戏",
+      "requirements": "安卓 5.0 以上 64位 ARM 电视/盒子 · arm64-v8a，32位电视装不上请换32位通用版 · 约 113MiB，建议电视留足空间 · 首次需允许访问 U 盘/存储添加游戏 · 不内置游戏，需自备游戏文件 · 手机当手柄需与电视同一局域网"
+    },
+    {
       "id": "usque",
       "name": "Usque",
       "packageName": "io.github.georgexie2333.usque",
